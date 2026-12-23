@@ -7,7 +7,7 @@ _This plugin was created through the Backstage CLI_
 ## Getting started
 
 Your plugin has been added to the app in this repository, meaning you'll be able
-to access it by running `yarn start` in the root directory, and then navigating
+to access it by running `yarn start` in the root directory of the repository, and then navigating
 to [/todo](http://localhost:3000/todo).
 
 The plugin also adds a demo **Todo** tab to the catalog entity pages. For now it
