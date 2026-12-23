@@ -5291,7 +5291,6 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@internal/backstage-plugin-todo-backend@portal:../../plugins/todo-backend::locator=backend%40workspace%3Apackages%2Fbackend"
   dependencies:
-    "@backstage/backend-defaults": "npm:^0.20.0"
     "@backstage/backend-plugin-api": "npm:^1.12.1"
     "@backstage/catalog-client": "npm:^1.16.5"
     "@backstage/errors": "npm:^1.4.1"

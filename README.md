@@ -11,23 +11,30 @@ yarn start
 
 ## Repository layout
 
-This repository contains three independent Yarn projects, each with its own
+This repository contains five independent Yarn projects, each with its own
 `yarn.lock` file:
 
-| Yarn project           | Workspaces                         | Lockfile                         |
-| ---------------------- | ---------------------------------- | -------------------------------- |
-| `.` (app)              | `packages/app`, `packages/backend` | `yarn.lock`                      |
-| `plugins/todo`         | the frontend plugin itself         | `plugins/todo/yarn.lock`         |
-| `plugins/todo-backend` | the backend plugin itself          | `plugins/todo-backend/yarn.lock` |
+| Yarn project               | Content                            | Lockfile                             |
+| -------------------------- | ---------------------------------- | ------------------------------------ |
+| `.` (app)                  | `packages/app`, `packages/backend` | `yarn.lock`                          |
+| `plugins/todo`             | the frontend plugin                | `plugins/todo/yarn.lock`             |
+| `plugins/todo-dev`         | dev app of the frontend plugin     | `plugins/todo-dev/yarn.lock`         |
+| `plugins/todo-backend`     | the backend plugin                 | `plugins/todo-backend/yarn.lock`     |
+| `plugins/todo-backend-dev` | dev backend of the backend plugin  | `plugins/todo-backend-dev/yarn.lock` |
 
 The app consumes the todo plugins via the `portal:` protocol. `yarn start`
 links the frontend plugin with `backstage-cli repo start --link plugins/todo`,
 so the plugin shares `react`, `react-dom` and `react-router` with the app
 instead of loading a second copy from `plugins/todo/node_modules`.
 
-Each plugin declares `"workspaces": ["."]` in its `package.json`. The Backstage
+The dev apps consume their plugin via the `portal:` protocol as well, and the
+frontend dev app links it with `--link ../todo`. Run `yarn install` and
+`yarn start` in `plugins/todo-dev` or `plugins/todo-backend-dev` to start a
+plugin in isolation. The plugins themselves have no `yarn start` script.
+
+Each plugin and dev app declares `"workspaces": ["."]` in its `package.json`. The Backstage
 CLI uses that field to detect the project root, without it the CLI would
-treat the app in the root directory as the project of the plugin.
+treat the app in the root directory as the project of the package.
 
 Each project is installed, tested and linted on its own:
 
@@ -61,12 +68,16 @@ packages resolved in the `yarn.lock` file of each Yarn project.
 
 | Package                                                     | Dependencies | Dev dependencies | Resolved packages in its `yarn.lock` |
 | ----------------------------------------------------------- | -----------: | ---------------: | -----------------------------------: |
-| Frontend plugin (`@internal/backstage-plugin-todo`)         |            7 |               20 |                                 2006 |
-| Backend plugin (`@internal/backstage-plugin-todo-backend`)  |            9 |               10 |                                 1884 |
+| Frontend plugin (`plugins/todo`)                            |            7 |               18 |                                 2005 |
+| Frontend dev app (`plugins/todo-dev`)                       |            5 |                4 |                                 1778 |
+| Backend plugin (`plugins/todo-backend`)                     |            8 |               10 |                                 1884 |
+| Backend dev app (`plugins/todo-backend-dev`)                |            4 |                4 |                                 1718 |
 | App (root `yarn.lock`, `packages/app` + `packages/backend`) |            - |                - |                                 2842 |
 
 The frontend plugin also declares 1 peer dependency (`react`). The dev
 dependencies of the plugins include the tooling that the root project used to
 provide (TypeScript, Jest, Prettier). Each lockfile count includes all direct
 and transitive dependencies and the workspace packages of the project. Most
-packages are resolved in more than one lockfile.
+packages are resolved in more than one lockfile. The lockfiles of the plugins
+barely shrank when the dev apps were separated, because the test utilities
+pull in mostly the same packages as the dev apps.

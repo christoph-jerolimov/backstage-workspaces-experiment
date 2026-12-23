@@ -1,6 +1,6 @@
 {
   "extends": "@backstage/cli/config/tsconfig.json",
-  "include": ["src", "dev", "config.d.ts", "migrations"],
+  "include": ["src", "config.d.ts", "migrations"],
   "exclude": ["node_modules"],
   "compilerOptions": {
     "outDir": "dist-types",

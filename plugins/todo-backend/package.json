@@ -16,7 +16,6 @@
   },
   "scripts": {
     "tsc": "tsc",
-    "start": "backstage-cli package start",
     "build": "backstage-cli package build",
     "lint": "backstage-cli package lint",
     "test": "backstage-cli package test",
@@ -26,7 +25,6 @@
     "prettier:check": "prettier --check ."
   },
   "dependencies": {
-    "@backstage/backend-defaults": "^0.20.0",
     "@backstage/backend-plugin-api": "^1.12.1",
     "@backstage/catalog-client": "^1.16.5",
     "@backstage/errors": "^1.4.1",

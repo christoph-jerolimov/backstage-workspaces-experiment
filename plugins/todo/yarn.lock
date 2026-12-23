@@ -1659,26 +1659,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@backstage/frontend-dev-utils@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "@backstage/frontend-dev-utils@npm:1.0.1"
-  dependencies:
-    "@backstage/frontend-defaults": "npm:^0.5.9"
-    "@backstage/frontend-plugin-api": "npm:^1.1.0"
-    "@backstage/plugin-app": "npm:^0.6.2"
-    "@backstage/ui": "npm:^0.20.1"
-  peerDependencies:
-    "@types/react": ^18.0.0
-    react: ^18.0.0
-    react-dom: ^18.0.0
-    react-router-dom: ^6.30.2
-  peerDependenciesMeta:
-    "@types/react":
-      optional: true
-  checksum: 10c0/0023f63a62c3827abf8308d0250677b5014b5a74ed1b78534774884cf8b3072101be7e4aea105404cfc9d74c9b85fed595570470ef0897c1bca558cc461e3a2f
-  languageName: node
-  linkType: hard
-
 "@backstage/frontend-plugin-api@npm:^1.1.0":
   version: 1.1.0
   resolution: "@backstage/frontend-plugin-api@npm:1.1.0"
@@ -2728,8 +2708,6 @@ __metadata:
     "@backstage/cli": "npm:^0.37.0"
     "@backstage/cli-defaults": "npm:^0.1.9"
     "@backstage/core-components": "npm:^0.18.17"
-    "@backstage/frontend-defaults": "npm:^0.5.9"
-    "@backstage/frontend-dev-utils": "npm:^1.0.1"
     "@backstage/frontend-plugin-api": "npm:^1.1.0"
     "@backstage/frontend-test-utils": "npm:^1.0.1"
     "@backstage/plugin-catalog-react": "npm:^4.1.0"

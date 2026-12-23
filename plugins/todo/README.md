@@ -18,6 +18,7 @@ system](https://backstage.io/docs/frontend-system/architecture/index), and you
 can find more information about building plugins in the [plugin builder
 documentation](https://backstage.io/docs/frontend-system/building-plugins/index).
 
-You can also serve the plugin in isolation by running `yarn start` in the plugin directory.
-This method of serving the plugin provides quicker iteration speed and a faster startup and hot reloads.
-It is only meant for local development, and the setup for it can be found inside the [/dev](./dev) directory.
+You can also serve the plugin in isolation by running `yarn start` in the
+[`plugins/todo-dev`](../todo-dev) directory. The dev app is its own Yarn project
+with its own `yarn.lock` file. It provides quicker iteration speed, a faster
+startup and hot reloads, and is only meant for local development.
