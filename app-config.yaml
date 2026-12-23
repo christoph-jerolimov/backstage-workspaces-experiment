@@ -6,14 +6,6 @@ app:
   packages: all
 
   extensions:
-    # Default landing page configuration.
-    # The catalog is mounted at /catalog by default but is overridden here to
-    # serve as the root page. To switch to the Home page, comment out the
-    # catalog path override and uncomment the path override under page:home below.
-    - page:catalog:
-        config:
-          path: /
-
     # Visit tracking records which pages users navigate to and is disabled by default.
     # Enable it to populate the Most Visited and Recently Visited widgets on the Home page.
     # Visit data is stored via UserSettings storage if available, otherwise browser localStorage.
@@ -50,7 +42,7 @@ app:
               timeZone: Asia/Tokyo
     - page:home:
         config:
-          # path: /
+          path: /
           defaultConfig:
             - component: HomePageSearchBar
               column: 0
@@ -65,11 +57,6 @@ app:
               height: 11
             - component: HomePageStarredEntities
               column: 4
-              row: 2
-              width: 4
-              height: 4
-            - component: HomePageRandomJoke
-              column: 8
               row: 2
               width: 4
               height: 4
