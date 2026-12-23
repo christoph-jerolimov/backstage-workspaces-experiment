@@ -5287,9 +5287,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@internal/backstage-plugin-todo-backend@portal:../../workspaces/todo/plugins/todo-backend::locator=backend%40workspace%3Apackages%2Fbackend":
+"@internal/backstage-plugin-todo-backend@portal:../../plugins/todo-backend::locator=backend%40workspace%3Apackages%2Fbackend":
   version: 0.0.0-use.local
-  resolution: "@internal/backstage-plugin-todo-backend@portal:../../workspaces/todo/plugins/todo-backend::locator=backend%40workspace%3Apackages%2Fbackend"
+  resolution: "@internal/backstage-plugin-todo-backend@portal:../../plugins/todo-backend::locator=backend%40workspace%3Apackages%2Fbackend"
   dependencies:
     "@backstage/backend-defaults": "npm:^0.20.0"
     "@backstage/backend-plugin-api": "npm:^1.12.1"
@@ -5303,9 +5303,9 @@ __metadata:
   languageName: node
   linkType: soft
 
-"@internal/backstage-plugin-todo@portal:../../workspaces/todo/plugins/todo::locator=app%40workspace%3Apackages%2Fapp":
+"@internal/backstage-plugin-todo@portal:../../plugins/todo::locator=app%40workspace%3Apackages%2Fapp":
   version: 0.0.0-use.local
-  resolution: "@internal/backstage-plugin-todo@portal:../../workspaces/todo/plugins/todo::locator=app%40workspace%3Apackages%2Fapp"
+  resolution: "@internal/backstage-plugin-todo@portal:../../plugins/todo::locator=app%40workspace%3Apackages%2Fapp"
   dependencies:
     "@backstage/core-components": "npm:^0.18.17"
     "@backstage/frontend-plugin-api": "npm:^1.1.0"
@@ -13198,7 +13198,7 @@ __metadata:
     "@backstage/plugin-techdocs-module-addons-contrib": "npm:^1.2.1"
     "@backstage/plugin-user-settings": "npm:^0.9.10"
     "@backstage/ui": "npm:^0.20.1"
-    "@internal/backstage-plugin-todo": "portal:../../workspaces/todo/plugins/todo"
+    "@internal/backstage-plugin-todo": "portal:../../plugins/todo"
     "@material-ui/core": "npm:^4.12.2"
     "@material-ui/icons": "npm:^4.9.1"
     "@playwright/test": "npm:^1.32.3"
@@ -13823,7 +13823,7 @@ __metadata:
     "@backstage/plugin-signals-backend": "npm:^0.3.22"
     "@backstage/plugin-techdocs-backend": "npm:^2.5.0"
     "@backstage/plugin-user-settings-backend": "npm:^0.4.10"
-    "@internal/backstage-plugin-todo-backend": "portal:../../workspaces/todo/plugins/todo-backend"
+    "@internal/backstage-plugin-todo-backend": "portal:../../plugins/todo-backend"
     app: "link:../app"
     better-sqlite3: "npm:^12.0.0"
     node-gyp: "npm:^10.0.0"
