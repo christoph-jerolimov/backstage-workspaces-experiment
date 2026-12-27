@@ -1,13 +1,8 @@
-# [Backstage](https://backstage.io)
+# [Backstage](https://backstage.io) workspaces experiment 🧪
 
-This is your newly scaffolded Backstage App, Good Luck!
-
-To start the app, run:
-
-```sh
-yarn install
-yarn start
-```
+An experiment that splits a Backstage app and its todo plugins into independent
+Yarn projects, each with its own `yarn.lock` file, to see how that affects
+dependencies and tooling.
 
 ## Repository layout
 
