@@ -81,3 +81,34 @@ and transitive dependencies and the workspace packages of the project. Most
 packages are resolved in more than one lockfile. The lockfiles of the plugins
 barely shrank when the dev apps were separated, because the test utilities
 pull in mostly the same packages as the dev apps.
+
+### Lockfiles compared to `main`
+
+On `main` there is a single root `yarn.lock` with 2910 resolved packages
+and the plugins have no lockfile of their own. The table compares the
+resolved packages of each lockfile on this branch with that file. The counts
+leave out the workspace and `portal:` entries, so they are slightly lower than
+in the table above.
+
+| Lockfile                             | Resolved packages | Also in the `yarn.lock` on `main` | Not on `main` |
+| ------------------------------------ | ----------------: | --------------------------------: | ------------: |
+| `yarn.lock`                          |              2836 |                              2836 |             0 |
+| `plugins/todo/yarn.lock`             |              2002 |                              2000 |             2 |
+| `plugins/todo-backend/yarn.lock`     |              1920 |                              1917 |             3 |
+| `plugins/todo-dev/yarn.lock`         |              1776 |                              1774 |             2 |
+| `plugins/todo-backend-dev/yarn.lock` |              1716 |                              1714 |             2 |
+
+- The root `yarn.lock` shrank by 74 packages. It no longer contains the test
+  and dev tooling of the plugins or `embedded-postgres`, and nothing new was
+  added to it.
+- Three versions in the lockfiles of the plugins and dev apps differ from
+  `main`:
+  - `@yarnpkg/core` resolves to 4.9.3 instead of 4.9.1, because the root
+    project pins 4.9.1 with a `resolutions` entry that the other projects do
+    not have.
+  - `memfs` 3.5.3 is resolved in addition to the versions on `main`.
+  - `lru-cache` 11.6.6 is resolved in addition to 11.6.3, only in
+    `plugins/todo-backend/yarn.lock`.
+- The five lockfiles together contain about 10,250 entries but only 2839
+  distinct packages, so most packages are recorded up to five times and can
+  drift apart on future updates.
