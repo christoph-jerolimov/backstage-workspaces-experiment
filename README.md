@@ -109,6 +109,6 @@ in the table above.
   - `memfs` 3.5.3 is resolved in addition to the versions on `main`.
   - `lru-cache` 11.6.6 is resolved in addition to 11.6.3, only in
     `plugins/todo-backend/yarn.lock`.
-- The five lockfiles together contain about 10,250 entries but only 2839
+- The five lockfiles together contain about 10,250 entries but only 2903
   distinct packages, so most packages are recorded up to five times and can
   drift apart on future updates.
