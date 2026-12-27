@@ -6,7 +6,7 @@ import { catalogServiceMock } from '@backstage/plugin-catalog-node/testUtils';
 // This is the development setup for your plugin that wires up a
 // minimal backend that can use both real and mocked plugins and services.
 //
-// Start up the backend by running `yarn start` in the package directory.
+// Start up the backend by running `yarn start` in this directory.
 // Once it's up and running, try out the following requests:
 //
 // Create a new todo item, standalone or for the sample component:
@@ -55,6 +55,6 @@ backend.add(
   }),
 );
 
-backend.add(import('../src'));
+backend.add(import('@internal/backstage-plugin-todo-backend'));
 
 backend.start();

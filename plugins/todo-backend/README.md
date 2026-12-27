@@ -22,7 +22,9 @@ backend.add(import('@internal/backstage-plugin-todo-backend'));
 ## Development
 
 This plugin backend can be started in a standalone mode from directly in this
-package with `yarn start`. It is a limited setup that is most convenient when
+package with `yarn start` in the
+[`plugins/todo-backend-dev`](../todo-backend-dev) directory, which is its own Yarn
+project with its own `yarn.lock` file. It is a limited setup that is most convenient when
 developing the plugin backend itself.
 
 If you want to run the entire project, including the frontend, run `yarn start` from the root directory.

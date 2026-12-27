@@ -1,0 +1,7 @@
+# Configuration for the standalone dev app of this plugin (`yarn start`)
+app:
+  title: Todo plugin dev app
+  baseUrl: http://localhost:3000
+
+backend:
+  baseUrl: http://localhost:7007

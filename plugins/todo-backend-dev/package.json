@@ -1,0 +1,33 @@
+{
+  "name": "@internal/backstage-plugin-todo-backend-dev",
+  "version": "0.1.0",
+  "license": "UNLICENSED",
+  "private": true,
+  "backstage": {
+    "role": "backend"
+  },
+  "workspaces": [
+    "."
+  ],
+  "scripts": {
+    "start": "backstage-cli package start",
+    "tsc": "tsc",
+    "lint": "backstage-cli package lint",
+    "clean": "backstage-cli package clean",
+    "prettier:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@backstage/backend-defaults": "^0.20.0",
+    "@backstage/backend-test-utils": "^1.13.0",
+    "@backstage/plugin-catalog-node": "^4.0.0",
+    "@internal/backstage-plugin-todo-backend": "portal:../todo-backend"
+  },
+  "devDependencies": {
+    "@backstage/cli": "^0.37.0",
+    "@backstage/cli-defaults": "^0.1.9",
+    "prettier": "^2.3.2",
+    "typescript": "~5.9.0"
+  },
+  "prettier": "@backstage/cli/config/prettier",
+  "packageManager": "yarn@4.13.0"
+}
