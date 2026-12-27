@@ -38,7 +38,6 @@
     "@backstage/core-components": "^0.18.17",
     "@backstage/frontend-plugin-api": "^1.1.0",
     "@backstage/plugin-catalog-react": "^4.1.0",
-    "@backstage/theme": "^0.7.5",
     "@backstage/ui": "^0.20.1",
     "@remixicon/react": ">=4.6.0 <4.9.0",
     "react-use": "^17.2.4"
@@ -54,9 +53,7 @@
     "@testing-library/dom": "^10.0.0",
     "@testing-library/jest-dom": "^6.0.0",
     "@testing-library/react": "^16.0.0",
-    "@testing-library/user-event": "^14.0.0",
     "@types/jest": "^30.0.0",
-    "@types/react-dom": "^18",
     "jest": "^30.5.0",
     "jsdom": "^27.1.0",
     "msw": "^2.0.0",

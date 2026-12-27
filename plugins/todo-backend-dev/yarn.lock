@@ -2339,7 +2339,6 @@ __metadata:
   resolution: "@internal/backstage-plugin-todo-backend@portal:../todo-backend::locator=%40internal%2Fbackstage-plugin-todo-backend-dev%40workspace%3A."
   dependencies:
     "@backstage/backend-plugin-api": "npm:^1.12.1"
-    "@backstage/catalog-client": "npm:^1.16.5"
     "@backstage/errors": "npm:^1.4.1"
     "@backstage/plugin-catalog-node": "npm:^4.0.0"
     "@backstage/types": "npm:^1.2.3"
