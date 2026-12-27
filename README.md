@@ -70,7 +70,7 @@ packages resolved in the `yarn.lock` file of each Yarn project.
 | ----------------------------------------------------------- | -----------: | ---------------: | -----------------------------------: |
 | Frontend plugin (`plugins/todo`)                            |            7 |               18 |                                 2005 |
 | Frontend dev app (`plugins/todo-dev`)                       |            5 |                4 |                                 1778 |
-| Backend plugin (`plugins/todo-backend`)                     |            8 |               10 |                                 1884 |
+| Backend plugin (`plugins/todo-backend`)                    |            8 |               12 |                                 1924 |
 | Backend dev app (`plugins/todo-backend-dev`)                |            4 |                4 |                                 1718 |
 | App (root `yarn.lock`, `packages/app` + `packages/backend`) |            - |                - |                                 2842 |
 
